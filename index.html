@@ -1,0 +1,172 @@
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>توقعات الذكاء الاصطناعي - موريتانيا</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    .console-box {
+      font-family: monospace;
+      background-color: #1a1a1a;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 0 20px #00ff88;
+      color: #00ff88;
+      height: 250px;
+      overflow-y: auto;
+    }
+    .loading-screen {
+      font-family: monospace;
+      background: #000;
+      color: #00ff88;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      flex-direction: column;
+      z-index: 50;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+    }
+    .hidden-screen {
+      display: none;
+    }
+    .disabled-btn {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .game-btn {
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- شاشة التحميل -->
+  <div id="loading" class="loading-screen hidden-screen">
+    <p>جارٍ التحميل... الرجاء الانتظار قليلاً.</p>
+  </div>
+
+  <div id="mainContent" class="">
+    <!-- الهيدر -->
+    <header class="w-full bg-gray-800 p-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-green-400">توقعات الذكاء الاصطناعي 1xBet موريتانيا</h1>
+      <nav class="space-x-4 space-x-reverse">
+        <a href="#how" class="hover:text-green-400">كيف يعمل</a>
+        <a href="#games" class="hover:text-green-400">الألعاب</a>
+        <a href="#start" class="hover:text-green-400">ابدأ</a>
+      </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="min-h-screen flex flex-col items-center justify-center px-4 text-center">
+      <h2 class="text-3xl md:text-5xl font-bold mb-6">
+        اربح أموالاً حقيقية مع توقعات ألعابنا بالذكاء الاصطناعي
+      </h2>
+      <p class="max-w-xl mb-8 text-gray-300">
+        انضم إلى آلاف اللاعبين الموريتانيين الذين يستخدمون الذكاء الاصطناعي للفوز في الألعاب الشهيرة. دقة ٩٦٪، توقعات مباشرة، وسحوبات سريعة بالأوقية الموريتانية (MRU)!
+      </p>
+
+      <!-- زر البداية -->
+      <button id="startButton" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-xl text-lg transition">
+        ابدأ الآن
+      </button>
+
+      <!-- إدخال الآي دي -->
+      <div id="idInputSection" class="hidden mt-6 max-w-sm w-full">
+        <input id="betIdInput" type="text" inputmode="numeric" pattern="\d*" placeholder="أدخل رقم حسابك 1xBet" class="w-full p-3 rounded-lg border border-gray-600 bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-green-400">
+        <button id="submitIdBtn" class="mt-4 w-full bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg">
+          تأكيد الحساب
+        </button>
+        <p id="inputError" class="hidden mt-2 text-red-500 text-sm">
+          الرجاء إدخال رقم حساب صحيح (٦ أرقام على الأقل).
+        </p>
+      </div>
+
+      <!-- أزرار الألعاب -->
+      <div id="gameButtonsSection" class="hidden mt-8 w-full max-w-md">
+        <h3 class="text-xl font-semibold mb-4">اختر لعبتك</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <a href="https://aviator-my-rhack.vercel.app/" class="game-btn bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg">
+            توقعات لعبة Aviator
+          </a>
+          <a href="https://mines-my-rhack.vercel.app/" class="game-btn bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-4 rounded-lg">
+            توقعات لعبة Mines
+          </a>
+          <button disabled="" class="game-btn disabled-btn bg-gray-600 text-white font-bold py-3 px-4 rounded-lg">
+            توقعات ضربات الجزاء (قريباً)
+          </button>
+        </div>
+        <p class="mt-4 text-gray-400 text-sm">
+          ميزة توقعات ضربات الجزاء ستتوفر قريباً للاعبين في موريتانيا.
+        </p>
+      </div>
+    </section>
+
+    <!-- كيف يعمل -->
+    <section id="how" class="py-16 bg-gray-800 px-4">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold mb-8 text-center">كيف يعمل؟</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-gray-700 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold mb-3 text-green-400">١. أدخل رقم حسابك</h3>
+            <p>أدخل رقم حسابك في 1xBet موريتانيا للبدء.</p>
+          </div>
+          <div class="bg-gray-700 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold mb-3 text-green-400">٢. اختر لعبة</h3>
+            <p>اختر من بين الألعاب المتوفرة.</p>
+          </div>
+          <div class="bg-gray-700 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold mb-3 text-green-400">٣. احصل على التوقعات</h3>
+            <p>ستحصل على توقعات دقيقة بالذكاء الاصطناعي بنسبة ٩٦٪.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="text-center text-gray-500 text-sm py-6">
+      © ٢٠٢٥ توقعات الذكاء الاصطناعي موريتانيا. غير تابع لـ 1xBet. العب بمسؤولية.
+    </footer>
+  </div>
+
+  <script>
+    // شاشة التحميل
+    setTimeout(() => {
+      document.getElementById("loading").classList.add("hidden-screen");
+      document.getElementById("mainContent").classList.remove("hidden-screen");
+    }, 3000);
+
+    // العناصر
+    const startButton = document.getElementById("startButton");
+    const idInputSection = document.getElementById("idInputSection");
+    const submitIdBtn = document.getElementById("submitIdBtn");
+    const betIdInput = document.getElementById("betIdInput");
+    const inputError = document.getElementById("inputError");
+    const gameButtonsSection = document.getElementById("gameButtonsSection");
+
+    // إظهار إدخال الآي دي عند الضغط
+    startButton.addEventListener("click", () => {
+      startButton.classList.add("hidden");
+      idInputSection.classList.remove("hidden");
+    });
+
+    // تحقق من صحة الرقم
+    submitIdBtn.addEventListener("click", () => {
+      const value = betIdInput.value.trim();
+      const isValid = /^\d{6,}$/.test(value);
+
+      if (!isValid) {
+        inputError.classList.remove("hidden");
+      } else {
+        inputError.classList.add("hidden");
+        idInputSection.classList.add("hidden");
+        gameButtonsSection.classList.remove("hidden");
+      }
+    });
+  </script>
+</body>
+</html>
+ 
